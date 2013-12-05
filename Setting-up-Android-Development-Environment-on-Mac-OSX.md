@@ -1,0 +1,3 @@
+Although **Calendula** is being initially developed as an Android app, it intends to become a "de facto" standard for personal therapy management in whichever platform you can think off. As a fist step for generalisation, we start by describing, or linking to a suitable description, how to set up Android Development environments for a number of such platforms.
+
+Check [this](http://www.cocos2d-x.org/wiki/Setting_up_Android_Development_Environment_on_Mac_OSX) if you want to use your Mac OS X to contribute to Calendula!
