@@ -1,0 +1,5 @@
+The Calendula project you can find on this repository uses the  [new gradle bulid system](http://tools.android.com/tech-docs/new-build-system) that comes with Android Studio, the new Android development environment provided by Google. Although Android Studio is currently available as an early access preview, it seems much more stable and user friendly than the combination Eclise + ADT, so we strongly recommend you to take a look at the official [Android Studio docs] (http://developer.android.com/sdk/installing/studio.html) to see how to set up a complete development environment on different platforms (Windows, Mac OS X and Linux) using this tool.
+
+If you prefer to continue using eclipse with the ADT plugin, please read [this section](http://developer.android.com/sdk/installing/index.html) in the Android docs about installing and configuring Eclipse+ADT plugin, and also [this document](http://developer.android.com/tools/projects/index.html) about managing projects on such environment.
+
+Mac OS X developers can also find helpful [this tutorial](http://www.cocos2d-x.org/wiki/Setting_up_Android_Development_Environment_on_Mac_OSX).

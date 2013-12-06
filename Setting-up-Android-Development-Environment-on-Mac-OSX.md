@@ -1,1 +1,0 @@
-Check [this](http://www.cocos2d-x.org/wiki/Setting_up_Android_Development_Environment_on_Mac_OSX) if you want to use your Mac OS X to contribute to Calendula!
